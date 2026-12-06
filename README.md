@@ -1,16 +1,10 @@
 ## 🙋‍♀️ Introducing myself 
 
-<img width="938" alt="Screen Shot 2025-02-19 at 22 55 50" src="https://github.com/user-attachments/assets/7a3a12f6-2dd6-487c-a6ec-4ee843aefab9" />
-
-Hello I'm Anabel! I'm a recent graduate at the University of Sydney, majoring in Data Science and Financial Mathematics. Through a combination of academic projects, industry internships, and full time experiences, I’ve gained hands-on experience applying data analytics and statistical modeling to real-world problems. I’m genuinely passionate about leveraging data to drive insight and impact, and I’m eager to continue growing professionally within data-driven and innovation-focused environments.
+Bachelor of Science student at the University of Sydney, majoring in Data Science with a minor in Software Development. Hands-on experience in data analysis, spatial datasets, user-centred prototyping and Java/Gradle workflows through university projects. Seeking a Data Science, Data Analytics, Software Development or Software Engineering internship or entry level role where I can contribute, learn from experienced teammates and grow my technical skills.
 
 ### 🧷 Projects
-Welcome to my portfolio, Click [here](https://github.com/AnabelGeraldine/Projects) to see my projects!
+Welcome to my portfolio, Click [here]() to see my projects!
 
-### 🎓 Certification
-[IBM Professional Data Science Certificate](https://github.com/AnabelGeraldine/IBM_ProfessionalDataScience_Certificate)
-
-[Microsoft Power BI Data Analyst Certificate](https://github.com/AnabelGeraldine/Microsoft-Power-BI-Certificate)
 
 ### 💻 Technical Skills & Tool
 
@@ -18,8 +12,8 @@ Welcome to my portfolio, Click [here](https://github.com/AnabelGeraldine/Project
 - **Python** (Pandas, NumPy, Scikit-learn, SciPy, Jupyter)  
 - **SQL** (PostgreSQL, SparkSQL, Databricks)  
 - **R** (RStudio, ggplot2, time series modeling)  
-- **SPSS**, **Excel (Advanced)**  
-- **Power BI**, **Tableau**, **Git**
+- **Excel**  
+- **Java**, **Figma**, **Git**
 
 #### Mathematics
 - **Statistical and Mathematical Analysis**: Proficient in statistical tests, distributions, stochastic processes, calculus, multivariable calculus, and linear algebra.
@@ -40,6 +34,6 @@ Welcome to my portfolio, Click [here](https://github.com/AnabelGeraldine/Project
 - **Image Processing and Spatial Data Analysis**: Skilled in handling complex image data and performing spatial data analysis.
 
 ## Connect with me!
-[LinkedIn](https://www.linkedin.com/in/anabelgeraldine/) 
+[LinkedIn](https://www.linkedin.com/in/regina-theodora-02o906/) 
 
-Reach me at anabelgeraldine24@gmail.com !!
+Reach me at reginatheodora02@gmail.com !!
